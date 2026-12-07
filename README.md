@@ -191,6 +191,6 @@ For this KITTI vehicle-detection task, **transfer learning provided the best bal
 
 ## Team Members
 
-Rogelio Aguilar
-Nicholson Alforque
-Juan Torres Colomina
+- Rogelio Aguilar
+- Nicholson Alforque
+- Juan Torres Colomina
