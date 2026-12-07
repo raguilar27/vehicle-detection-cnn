@@ -193,3 +193,9 @@ Large source datasets and model weights are not intended to be stored directly i
 ## Key Takeaway
 
 For this KITTI vehicle-detection task, **transfer learning provided the best balance of accuracy, convergence speed, and minority-class performance**. Enhanced augmentation improved on the scratch baseline but did not surpass the standard transfer-learning model.
+
+## Team Members
+
+Rogelio Aguilar
+Nicholson Alforque
+Juan Torres Colomina
