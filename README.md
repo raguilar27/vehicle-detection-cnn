@@ -149,15 +149,10 @@ vehicle-detection-cnn/
 │   └── kitti_vehicle.yaml
 ├── notebooks/
 │   └── vehicle_detection_kitti.ipynb
-├── src/
-│   ├── eda.py
-│   ├── preprocessing.py
-│   ├── train.py
-│   └── evaluate.py
 ├── runs/
 │   └── detect/
-├── results/
-└── report/
+├── report/
+└──    └── Team5_FinalReport.pdf
 ```
 
 The complete analysis and modeling workflow is currently contained in the Jupyter notebook. The `src/` directory contains supporting module scaffolds for separating the workflow into reusable components.
